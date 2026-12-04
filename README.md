@@ -3,6 +3,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:6a4cf5&height=230&section=header&text=Ajeet%20Chaurasiya&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20Developer%20%E2%80%A2%20ML%20Engineer%20%E2%80%A2%20Builder&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Ajeet Chaurasiya" />
 </p>
 
+
 <p align="center">
   <a href="https://github.com/AJEETCHAURASIYA">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=6A4CF5&center=true&vCenter=true&multiline=false&width=640&height=50&lines=Hi+%F0%9F%91%8B+I'm+Ajeet+Chaurasiya;Django+%26+Laravel+Full+Stack+Developer;Machine+Learning+%26+Data+Enthusiast;Building+Sofra+Consultancy+Services+%F0%9F%9A%80;Always+learning%2C+always+shipping+%E2%9A%A1" alt="Typing SVG" />
