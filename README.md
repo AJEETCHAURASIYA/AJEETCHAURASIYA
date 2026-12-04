@@ -167,18 +167,3 @@ class AjeetChaurasiya:
 </p>
 
 ---
-
-<!-- ════════════════════  ABOUT  ════════════════════ -->
-<img align="right" alt="Coding" width="340" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
-
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> About me
-
-```python
-class AjeetChaurasiya:
-    role       = "Full Stack Developer & ML Engineer"
-    building   = "Sofra Consultancy Services — IT services, web & software"
-    learned    = ["Django Full Stack", "Laravel", "REST APIs", "SQL"]
-    learning   = ["Machine Learning", "Deep Learning", "Cloud & DevOps"]
-    ask_me     = "Full stack web development and machine learning"
-    reach_me   = "ajeetsofra@gmail.com"
-    fun_fact   = "I turn coffee ☕ and curiosity into shipped products"
